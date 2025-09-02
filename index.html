@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OtakuHub Contact Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>🔥 OtakuHub Contact Manager</h1>
+            <p class="subtitle">Demon Slayer: Infinity Castle Event</p>
+        </header>
+
+        <!-- Event Info Card -->
+        <div class="event-card">
+            <div class="event-header">
+                <h2>📍 Ventura Cinemas, Samonda – Ibadan</h2>
+                <p>📅 Saturday, Sept 13 | 3 PM – 7 PM</p>
+            </div>
+            <div class="message-preview">
+                <h3>Message to Send:</h3>
+                <div class="message-text" id="messagePreview">
+                    🔥 OtakuHub x Filmhouse Cinemas 🔥<br>
+                    We're bringing Demon Slayer: Infinity Castle to the BIG screen! 🎬✨<br>
+                    📍 Ventura Cinemas, Samonda – Ibadan<br>
+                    📅 Saturday, Sept 13 | 3 PM – 7 PM<br>
+                    Seats are LIMITED, and once they're gone, that's it. Don't wait till last minute.<br>
+                    🎟️ Lock in your ticket now 👉 https://bit.ly/OTAKUHUB
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls Section -->
+        <div class="controls">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search contacts..." />
+                <button id="clearSearch">Clear</button>
+            </div>
+            
+            <div class="stats">
+                <span id="contactCount">Loading contacts...</span>
+                <span id="sentCount">Sent: 0</span>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Contacts</button>
+                <button class="filter-btn" data-filter="sent">Sent</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+            </div>
+        </div>
+
+        <!-- Contacts Grid -->
+        <div class="contacts-grid" id="contactsGrid">
+            <!-- Contacts will be dynamically loaded here -->
+        </div>
+
+        <!-- Loading State -->
+        <div class="loading" id="loadingState">
+            <div class="spinner"></div>
+            <p>Loading contacts...</p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>OtakuHub Event Manager | Built for reaching anime fans efficiently</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="contacts.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
